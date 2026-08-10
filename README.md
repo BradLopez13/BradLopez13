@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Brad López 👋
 
-<!--
-**BradLopez13/BradLopez13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Developer focused on building maintainable web applications with
+React, TypeScript and Node.js.
 
-Here are some ideas to get you started:
+I have professional experience working on existing production codebases,
+improving frontend architecture, refactoring legacy code and establishing
+automated quality standards through CI/CD, ESLint and commit conventions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+
+- **Frontend:** React, TypeScript, JavaScript, HTML and CSS
+- **Backend:** Node.js, REST APIs and relational databases
+- **Engineering:** Git, CI/CD, ESLint, Commitlint and code review
+- **Additional background:** Java, Python and cybersecurity
+
+## What I care about
+
+- Clear and maintainable architecture
+- Automated quality checks
+- Reusable components and clean interfaces
+- Practical documentation and developer onboarding
+- Using AI-assisted development with careful technical validation
+
+## Current focus
+
+I'm currently strengthening my full-stack and software architecture skills,
+with a long-term interest in scalable systems and application security.
+
+## Let's connect
+
+- [LinkedIn](https://www.linkedin.com/in/bradlopezbasantes)
+- Email: bradlopezbasantes@gmail.com
