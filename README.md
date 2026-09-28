@@ -41,6 +41,7 @@ The `java-*`, `csharp-*` and `python-*` repositories are 2023 coursework, kept a
   Testcontainers, not mocks, and CI runs the same suite plus an end-to-end test.
 - **AI-assisted, human-owned.** I design the architecture and make the decisions; AI helps
   me implement them. Nothing merges without review and green tests.
+
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/bradlopezbasantes) · bradlopezbasantes@gmail.com
