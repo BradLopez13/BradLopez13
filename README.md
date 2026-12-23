@@ -18,7 +18,7 @@ frontend in English and Spanish with an end-to-end Playwright test.
 Fastify · PostgreSQL · Drizzle · Zod · React · Playwright · GitHub Actions
 
 **[casino_online](https://github.com/BradLopez13/casino_online)** · [live demo](https://casino-online-nu.vercel.app)
-Final project of my web development degree (2025). A play-money casino in Angular 19 and
+Final project of my Higher Technician diploma in web development (2025). A play-money casino in Angular 19 and
 Firebase, with the Firestore security rules covered by 21 emulator tests and lazy-loaded
 routes that keep the initial bundle under 500 kB.
 
